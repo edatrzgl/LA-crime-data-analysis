@@ -12,6 +12,9 @@ This repository contains exploratory data analysis of publicly available crime r
 - Investigating hourly crime patterns (with and without identity theft)
 - Visualizing peak crime hours
 
+<img width="961" height="688" alt="image" src="https://github.com/user-attachments/assets/58e8043e-740f-4424-8b24-e206a972bf54" />
+
+
 ## Dataset
 
 - **File**: `Crime_Data_from_2020_to_Present.csv`
